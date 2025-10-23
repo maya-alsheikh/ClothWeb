@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1089117152949",
+    "project_id": "resapp-822dc",
+    "storage_bucket": "resapp-822dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1089117152949:android:276363479d9007f717c0fc",
+        "android_client_info": {
+          "package_name": "com.example.resapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA91h7rdVOTZA56PSBeBqIiK58XuaDgeG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
